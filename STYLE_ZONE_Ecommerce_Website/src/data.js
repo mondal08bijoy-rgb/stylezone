@@ -1,0 +1,16 @@
+export const products = [
+  {id:1,name:"Shadow Oversized Tee",category:"T-Shirts",price:890,oldPrice:1190,tag:"BESTSELLER",color:"Jet Black",sizes:["S","M","L","XL"],image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",description:"A relaxed everyday silhouette with a heavyweight feel. Built for effortless styling."},
+  {id:2,name:"Urban Utility Shirt",category:"Shirts",price:1490,oldPrice:1790,tag:"NEW DROP",color:"Charcoal",sizes:["M","L","XL"],image:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85",description:"A clean utility-inspired layer that moves easily from day to night."},
+  {id:3,name:"Essential Hoodie",category:"Hoodies",price:1890,oldPrice:2290,tag:"LIMITED",color:"Washed Black",sizes:["M","L","XL"],image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",description:"Soft, warm and made for the days when comfort is the whole look."},
+  {id:4,name:"Everyday Relaxed Tee",category:"T-Shirts",price:790,oldPrice:990,tag:"POPULAR",color:"Off White",sizes:["S","M","L","XL"],image:"https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=85",description:"A versatile relaxed-fit tee with a minimal, timeless finish."},
+  {id:5,name:"Street Form Overshirt",category:"Shirts",price:1690,oldPrice:1990,tag:"TRENDING",color:"Olive",sizes:["M","L","XL"],image:"https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85",description:"Structured yet easy to wear. An elevated streetwear staple."},
+  {id:6,name:"Core Zip Hoodie",category:"Hoodies",price:2190,oldPrice:2590,tag:"NEW DROP",color:"Graphite",sizes:["M","L","XL"],image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=900&q=85",description:"A clean zip layer designed for everyday rotation."},
+  {id:7,name:"Motion Cargo Pants",category:"Bottoms",price:1790,oldPrice:2190,tag:"STAFF PICK",color:"Black",sizes:["30","32","34","36"],image:"https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=900&q=85",description:"Functional details meet a relaxed fit for a confident everyday look."},
+  {id:8,name:"Daily Essential Cap",category:"Accessories",price:590,oldPrice:750,tag:"ADD-ON",color:"Black",sizes:["ONE SIZE"],image:"https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",description:"The finishing touch. Minimal branding and an easy adjustable fit."}
+];
+export const categories = [
+  {name:"T-Shirts",count:"08 styles",image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"},
+  {name:"Hoodies",count:"05 styles",image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85"},
+  {name:"Shirts",count:"06 styles",image:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85"},
+  {name:"Bottoms",count:"04 styles",image:"https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=900&q=85"}
+];
